@@ -15,7 +15,7 @@ local Camera = workspace.CurrentCamera
 local Settings = {
 	LockOn = false,
 	TargetPart = "Head", -- "Head" or "HumanoidRootPart"
-	ESP = true, -- Disabled by default
+	ESP = false, -- Disabled by default
 
 	FOV = 130,
 	Smoothness = 1,
