@@ -24,7 +24,7 @@ local Settings = {
 
 	HeadLockKey = Enum.KeyCode.Q,
 	ChestLockKey = Enum.KeyCode.Z, -- Default keybind set to Z
-	UIToggleKey = Enum.KeyCode.Comma,
+	UIToggleKey = Enum.KeyCode.RightAlt,
 }
 
 local SystemActive = true
