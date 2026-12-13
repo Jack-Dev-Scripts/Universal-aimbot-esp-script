@@ -15,16 +15,16 @@ local Camera = workspace.CurrentCamera
 local Settings = {
 	LockOn = false,
 	TargetPart = "Head", -- "Head" or "HumanoidRootPart"
-	ESP = false, -- Disabled by default
+	ESP = true, -- Disabled by default
 
 	FOV = 130,
-	Smoothness = 0.15,
+	Smoothness = 1,
 
 	ESPColor = Color3.fromRGB(170, 90, 255),
 
 	HeadLockKey = Enum.KeyCode.Q,
 	ChestLockKey = Enum.KeyCode.Z, -- Default keybind set to Z
-	UIToggleKey = Enum.KeyCode.RightAlt,
+	UIToggleKey = Enum.KeyCode.comma,
 }
 
 local SystemActive = true
